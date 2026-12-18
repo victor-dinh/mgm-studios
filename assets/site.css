@@ -13,6 +13,34 @@
   --shadow: rgba(88, 53, 30, 0.1);
 }
 
+/* Screenshots and captions on the recitation app and its guides. */
+.chanting-page .gallery {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.chanting-page .gallery figure {
+  min-width: 0;
+  margin: 0;
+}
+.chanting-page figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.chanting-page .seo-article-section figure {
+  width: min(330px, 100%);
+  margin: 24px 0;
+}
+.chanting-page .seo-article-section figure img {
+  display: block;
+  height: auto;
+  border-radius: 16px;
+}
+@media (max-width: 700px) {
+  .chanting-page .gallery {
+    grid-template-columns: repeat(4, 78%);
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -1189,3 +1217,12 @@ footer {
     margin: 0 0 0 auto;
   }
 }
+
+/* TableGo product and setup-guide screenshots use the existing card layout. */
+.tablego-page .gallery figure { margin: 0; }
+.tablego-page .gallery figcaption { padding: 10px 4px; color: var(--muted); line-height: 1.5; }
+.tablego-page .seo-content figure { max-width: 375px; margin: 24px auto; }
+.tablego-page .seo-content figure img { width: 100%; height: auto; display: block; border-radius: 16px; }
+.tablego-page .seo-content figcaption { color: var(--muted); text-align: center; margin-top: 10px; line-height: 1.5; }
+.tablego-page .seo-hero { padding-top: 28px; }
+.tablego-page .product-actions { flex-wrap: wrap; }
